@@ -88,7 +88,7 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.45s"
              begin="0.30s" fill="freeze"/>
     <text x="40" y="206" class="label">CONSISTENCY</text>
-    <text x="154" y="206" class="signal">2-day streak · 3373 contributions</text>
+    <text x="154" y="206" class="signal">0-day streak · 3373 contributions</text>
     <rect x="364" y="196" width="300" height="12" rx="6" class="track"/>
     <rect x="364" y="196" width="300.0" height="12" rx="6" class="fill">
       <animate attributeName="width" from="0" to="300.0"
@@ -127,9 +127,9 @@
 
   <line x1="40" y1="268" x2="860" y2="268" stroke="#fff" stroke-opacity="0.18" stroke-width="1"/>
   <text x="40" y="286" class="foot"><tspan class="accent">3373</tspan> contributions
-    &#183; <tspan class="accent">2d</tspan> streak
+    &#183; <tspan class="accent">0d</tspan> streak
     &#183; 421 repos &#183; 7 languages
     &#183; 8 stars</text>
-  <text x="860" y="286" class="foot" text-anchor="end">2026-12-16 02:33 UTC</text>
+  <text x="860" y="286" class="foot" text-anchor="end">2026-12-17 13:39 UTC</text>
 
 </svg>
