@@ -62,23 +62,23 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.45s"
              begin="0.02s" fill="freeze"/>
     <text x="40" y="126" class="label">BREADTH</text>
-    <text x="154" y="126" class="signal">8 languages · 10 repos touched</text>
+    <text x="154" y="126" class="signal">8 languages · 9 repos touched</text>
     <rect x="364" y="116" width="300" height="12" rx="6" class="track"/>
-    <rect x="364" y="116" width="150.0" height="12" rx="6" class="fill">
-      <animate attributeName="width" from="0" to="150.0"
+    <rect x="364" y="116" width="138.0" height="12" rx="6" class="fill">
+      <animate attributeName="width" from="0" to="138.0"
                dur="1.05s" begin="0.30s" fill="freeze"
                calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1"/>
     </rect>
-    <text x="678" y="126" class="score">0.50</text>
+    <text x="678" y="126" class="score">0.46</text>
   </g>
   <g>
     <animate attributeName="opacity" from="0" to="1" dur="0.45s"
              begin="0.16s" fill="freeze"/>
     <text x="40" y="166" class="label">COMMITS</text>
-    <text x="154" y="166" class="signal">587 commits this year</text>
+    <text x="154" y="166" class="signal">583 commits this year</text>
     <rect x="364" y="156" width="300" height="12" rx="6" class="track"/>
-    <rect x="364" y="156" width="219.4" height="12" rx="6" class="fill">
-      <animate attributeName="width" from="0" to="219.4"
+    <rect x="364" y="156" width="218.0" height="12" rx="6" class="fill">
+      <animate attributeName="width" from="0" to="218.0"
                dur="1.05s" begin="0.44s" fill="freeze"
                calcMode="spline" keySplines="0.16 1 0.3 1" keyTimes="0;1"/>
     </rect>
@@ -88,7 +88,7 @@
     <animate attributeName="opacity" from="0" to="1" dur="0.45s"
              begin="0.30s" fill="freeze"/>
     <text x="40" y="206" class="label">CONSISTENCY</text>
-    <text x="154" y="206" class="signal">1-day streak · 3382 contributions</text>
+    <text x="154" y="206" class="signal">2-day streak · 3451 contributions</text>
     <rect x="364" y="196" width="300" height="12" rx="6" class="track"/>
     <rect x="364" y="196" width="300.0" height="12" rx="6" class="fill">
       <animate attributeName="width" from="0" to="300.0"
@@ -114,22 +114,22 @@
   <g>
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze"/>
     <text x="742" y="190" class="glabel">52-week contributions</text>
-    <path d="M742.0,248.0 L744.3,248.0 L746.6,248.0 L748.9,247.6 L751.2,246.7 L753.5,246.4 L755.8,246.0 L758.2,247.6 L760.5,247.0 L762.8,247.2 L765.1,246.8 L767.4,246.8 L769.7,246.8 L772.0,247.5 L774.3,247.9 L776.6,247.7 L778.9,248.0 L781.2,248.0 L783.5,248.0 L785.8,247.9 L788.2,248.0 L790.5,247.9 L792.8,247.9 L795.1,247.7 L797.4,247.8 L799.7,247.8 L802.0,247.5 L804.3,247.5 L806.6,247.8 L808.9,247.4 L811.2,245.0 L813.5,246.4 L815.8,245.3 L818.2,246.7 L820.5,242.7 L822.8,246.3 L825.1,246.0 L827.4,244.4 L829.7,247.1 L832.0,244.2 L834.3,242.5 L836.6,239.7 L838.9,243.6 L841.2,245.5 L843.5,242.2 L845.8,243.9 L848.2,244.2 L850.5,202.0 L852.8,230.0 L855.1,231.4 L857.4,245.0 L859.7,247.7 L862.0,247.7 L862.0,248.0 L742.0,248.0 Z" class="spark-area"/>
-    <path d="M742.0,248.0 L744.3,248.0 L746.6,248.0 L748.9,247.6 L751.2,246.7 L753.5,246.4 L755.8,246.0 L758.2,247.6 L760.5,247.0 L762.8,247.2 L765.1,246.8 L767.4,246.8 L769.7,246.8 L772.0,247.5 L774.3,247.9 L776.6,247.7 L778.9,248.0 L781.2,248.0 L783.5,248.0 L785.8,247.9 L788.2,248.0 L790.5,247.9 L792.8,247.9 L795.1,247.7 L797.4,247.8 L799.7,247.8 L802.0,247.5 L804.3,247.5 L806.6,247.8 L808.9,247.4 L811.2,245.0 L813.5,246.4 L815.8,245.3 L818.2,246.7 L820.5,242.7 L822.8,246.3 L825.1,246.0 L827.4,244.4 L829.7,247.1 L832.0,244.2 L834.3,242.5 L836.6,239.7 L838.9,243.6 L841.2,245.5 L843.5,242.2 L845.8,243.9 L848.2,244.2 L850.5,202.0 L852.8,230.0 L855.1,231.4 L857.4,245.0 L859.7,247.7 L862.0,247.7" class="spark-line" stroke-dasharray="192" stroke-dashoffset="192">
+    <path d="M742.0,248.0 L744.3,248.0 L746.6,248.0 L748.9,247.6 L751.2,246.7 L753.5,246.4 L755.8,246.0 L758.2,247.6 L760.5,247.0 L762.8,247.2 L765.1,246.8 L767.4,246.8 L769.7,246.8 L772.0,247.5 L774.3,247.9 L776.6,247.7 L778.9,248.0 L781.2,248.0 L783.5,248.0 L785.8,247.9 L788.2,248.0 L790.5,247.9 L792.8,247.9 L795.1,247.7 L797.4,247.8 L799.7,247.8 L802.0,247.5 L804.3,247.5 L806.6,247.8 L808.9,247.4 L811.2,245.0 L813.5,246.4 L815.8,245.3 L818.2,246.7 L820.5,242.7 L822.8,246.3 L825.1,246.0 L827.4,244.4 L829.7,247.1 L832.0,244.2 L834.3,242.5 L836.6,239.7 L838.9,243.6 L841.2,245.5 L843.5,242.2 L845.8,243.9 L848.2,244.2 L850.5,202.0 L852.8,230.0 L855.1,231.4 L857.4,245.0 L859.7,247.7 L862.0,244.5 L862.0,248.0 L742.0,248.0 Z" class="spark-area"/>
+    <path d="M742.0,248.0 L744.3,248.0 L746.6,248.0 L748.9,247.6 L751.2,246.7 L753.5,246.4 L755.8,246.0 L758.2,247.6 L760.5,247.0 L762.8,247.2 L765.1,246.8 L767.4,246.8 L769.7,246.8 L772.0,247.5 L774.3,247.9 L776.6,247.7 L778.9,248.0 L781.2,248.0 L783.5,248.0 L785.8,247.9 L788.2,248.0 L790.5,247.9 L792.8,247.9 L795.1,247.7 L797.4,247.8 L799.7,247.8 L802.0,247.5 L804.3,247.5 L806.6,247.8 L808.9,247.4 L811.2,245.0 L813.5,246.4 L815.8,245.3 L818.2,246.7 L820.5,242.7 L822.8,246.3 L825.1,246.0 L827.4,244.4 L829.7,247.1 L832.0,244.2 L834.3,242.5 L836.6,239.7 L838.9,243.6 L841.2,245.5 L843.5,242.2 L845.8,243.9 L848.2,244.2 L850.5,202.0 L852.8,230.0 L855.1,231.4 L857.4,245.0 L859.7,247.7 L862.0,244.5" class="spark-line" stroke-dasharray="192" stroke-dashoffset="192">
       <animate attributeName="stroke-dashoffset" from="192" to="0"
                dur="1.6s" begin="0.6s" fill="freeze"
                calcMode="spline" keySplines="0.3 0.9 0.3 1" keyTimes="0;1"/>
     </path>
-    <circle cx="862.0" cy="247.7" r="3" class="spark-dot">
+    <circle cx="862.0" cy="244.5" r="3" class="spark-dot">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
   </g>
 
   <line x1="40" y1="268" x2="860" y2="268" stroke="#fff" stroke-opacity="0.18" stroke-width="1"/>
-  <text x="40" y="286" class="foot"><tspan class="accent">3382</tspan> contributions
-    &#183; <tspan class="accent">1d</tspan> streak
-    &#183; 424 repos &#183; 8 languages
+  <text x="40" y="286" class="foot"><tspan class="accent">3451</tspan> contributions
+    &#183; <tspan class="accent">2d</tspan> streak
+    &#183; 427 repos &#183; 8 languages
     &#183; 8 stars</text>
-  <text x="860" y="286" class="foot" text-anchor="end">2026-12-23 14:12 UTC</text>
+  <text x="860" y="286" class="foot" text-anchor="end">2026-12-24 14:15 UTC</text>
 
 </svg>
